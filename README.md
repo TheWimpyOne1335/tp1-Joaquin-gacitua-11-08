@@ -1,0 +1,5 @@
+1) Los use para poner pequeños titulos sobre las diferentes secciones de mi pagina
+2) Usaremos Ul cuando queremos hacer una lista no ordenada basicamente una lista que no tenga un orden especifico como una lista del supermercado que no importa el orden, pero por el otro lado, usaremos ol para crear una lista ordenada asi como un ranking
+3) el atributo alt es importante ya que, si la exportacion de nuestra imagen a nuestro sitio web falla, podremos programar un texto para aparecer cuando nuestra imagen no pueda aparecer.
+4) Mi imagen usa ruta relativa, o sea (./) y la elegi porque es la forma que el profesor nos enseño para hacerlo
+5) su diferencia cae en su significado semantico, por ejemplo "strong" es usada para resaltar que algo es importante o urgente mientras que "em" indicando que el texto debe leerse de forma diferente o con un enfasis acustico.
